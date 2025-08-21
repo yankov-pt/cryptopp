@@ -1,6 +1,6 @@
 ### Crypto++ Forking
 
-# Confirmed CVE fixes not found in original Crypto++ repository
+# Confirmed CVE fixes not (or only partially) found in original Crypto++ repository
 - CVE-2024-28285
 - CVE-2023-50981
 Relevant patches:
