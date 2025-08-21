@@ -1,7 +1,8 @@
 ### Crypto++ Forking
 
-Since the original repository seems somewhat dead, we have forked Crypto++ and applied all pending PRs. We're currently
-going through the issue list to address them.
+# Confirmed CVE fixes not found in original Crypto++ repository
+- CVE-2024-28285
+
 
 # Crypto++ Code Examples
 
